@@ -1,4 +1,8 @@
 # Gimbal_3DOF
+### Final prototype mounted on a drone:
+![Gimbal mounted on drone](images/gimball_1.png)
+![Gimbal mounted on drone](images/gimbal_2.png)
+
 
 ---
 
@@ -89,7 +93,7 @@ The connection from 5v to vin is optional since the power to arduino is also del
 
 ---
 
-## 🧩 Hardware & Software
+##  Hardware & Software
 
 **Hardware:**
 - FS510R servos provide accurate positioning with low power consumption.
@@ -104,7 +108,7 @@ The connection from 5v to vin is optional since the power to arduino is also del
 
 ---
 
-## 📈  Simulations
+##   Simulations
 
 The project included modal simulations (FEM) using Siemens NX. These simulations helped with:
 
@@ -116,17 +120,12 @@ Simulation results guided mechanical redesigns and ensured robustness in real-wo
 
 ---
 
-## 🖼️ Prototype Images
 
-### ✅ Final prototype mounted on a drone:
-![Gimbal mounted on drone](images/gimball_1.png)
-![Gimbal mounted on drone](images/gimbal_2.png)
-![Gimbal mounted on drone](images/gimball_22.png)
-
-### 🛠️ Assembled components:
+###  Assembled components:
 ![Gimbal parts](images/gimbal_parts.png)
 
 ### 🖥️ GUI for testing and visualization:
 ![GUI](images/gui.png)
 
 ---
+README created with help of AI.

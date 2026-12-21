@@ -54,7 +54,7 @@
 | 7.4 v lipo          | a small lipo battery 2s          |
 
 ### Connection scheme for the prototype 
-#### 🧭 Servo Motor Pinout
+####  Servo Motor Pinout
 
 | Servo Axis | Signal Pin (Arduino) | VCC (5 V from LM7805) | GND (Common Ground) |
 |------------|----------------------|------------------------|----------------------|
@@ -85,7 +85,7 @@ The connection from 5v to vin is optional since the power to arduino is also del
 
 ---
 
-## 💻 Usage
+##  Usage
 
 1. Connect all components using the provided PCB or wire manually according to the schematic.
 2. Upload the firmware from the `Arduino_example\GimbalControl1` directory to the Arduino.
@@ -126,7 +126,7 @@ Simulation results guided mechanical redesigns and ensured robustness in real-wo
 ###  Assembled components:
 ![Gimbal parts](images/gimbal_parts.png)
 
-### 🖥️ GUI for testing and visualization:
+###  GUI for testing:
 ![GUI](images/gui.png)
 
 ---

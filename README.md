@@ -4,6 +4,7 @@
 ![Gimbal mounted on drone](images/gimbal_2.png)
 
 
+
 ---
 
 ##  Project Description
@@ -40,6 +41,7 @@
 | PCB                 | Custom PCB or Arduino prototype  |
 | Logic level shifters| 2× SN74LV1T34                    |
 | Vibration dampers   | Silicone-based, hand-cut         |
+<img width="600"  alt="pcb_1" src="https://github.com/user-attachments/assets/dc46f71e-f956-4d20-bda7-2f989fcd15c6" />
 
 ### Hardware of Prototype
 
